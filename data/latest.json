@@ -1,37 +1,37 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-28T06:58:43.302Z",
+  "generatedAt": "2026-12-28T19:14:39.289Z",
   "sources": {
     "alerts": {
       "name": "CISA cybersecurity advisories",
       "url": "https://www.cisa.gov/cybersecurity-advisories/alerts.xml",
       "status": "ok",
-      "lastAttemptAt": "2026-12-28T06:58:43.302Z",
-      "lastSuccessAt": "2026-12-28T06:58:43.302Z",
+      "lastAttemptAt": "2026-12-28T19:14:39.289Z",
+      "lastSuccessAt": "2026-12-28T19:14:39.289Z",
       "dataDate": "2026-12-23T12:00:00.000Z"
     },
     "kev": {
       "name": "CISA Known Exploited Vulnerabilities",
       "url": "https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json",
       "status": "ok",
-      "lastAttemptAt": "2026-12-28T06:58:43.302Z",
-      "lastSuccessAt": "2026-12-28T06:58:43.302Z",
+      "lastAttemptAt": "2026-12-28T19:14:39.289Z",
+      "lastSuccessAt": "2026-12-28T19:14:39.289Z",
       "dataDate": "2026-12-23T17:48:01.474Z"
     },
     "epss": {
       "name": "FIRST EPSS",
       "url": "https://api.first.org/data/v1/epss",
       "status": "ok",
-      "lastAttemptAt": "2026-12-28T06:58:43.302Z",
-      "lastSuccessAt": "2026-12-28T06:58:43.302Z",
-      "dataDate": "2026-12-27"
+      "lastAttemptAt": "2026-12-28T19:14:39.289Z",
+      "lastSuccessAt": "2026-12-28T19:14:39.289Z",
+      "dataDate": "2026-12-28"
     },
     "benchmarks": {
       "name": "Published research source checks",
       "url": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls",
       "status": "ok",
-      "lastAttemptAt": "2026-12-28T06:58:43.302Z",
-      "lastSuccessAt": "2026-12-28T06:58:43.302Z",
+      "lastAttemptAt": "2026-12-28T19:14:39.289Z",
+      "lastSuccessAt": "2026-12-28T19:14:39.289Z",
       "message": "Source checks confirm the curated figures or unchanged source documents; they do not create new research observations."
     }
   },
@@ -52,9 +52,9 @@
         "ransomware": false,
         "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156442",
-        "epss": 0.01143,
-        "percentile": 0.68492,
-        "scoreDate": "2026-12-27"
+        "epss": 0.02174,
+        "percentile": 0.83397,
+        "scoreDate": "2026-12-28"
       },
       {
         "cve": "CVE-2026-156441",
@@ -65,9 +65,9 @@
         "ransomware": false,
         "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-156441",
-        "epss": 0.01624,
-        "percentile": 0.77582,
-        "scoreDate": "2026-12-27"
+        "epss": 0.03033,
+        "percentile": 0.88275,
+        "scoreDate": "2026-12-28"
       },
       {
         "cve": "CVE-2026-144980",
@@ -79,8 +79,8 @@
         "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-144980",
         "epss": 0.01298,
-        "percentile": 0.72087,
-        "scoreDate": "2026-12-27"
+        "percentile": 0.72103,
+        "scoreDate": "2026-12-28"
       },
       {
         "cve": "CVE-2026-125615",
@@ -93,7 +93,7 @@
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-125615",
         "epss": 0.8246,
         "percentile": 0.99675,
-        "scoreDate": "2026-12-27"
+        "scoreDate": "2026-12-28"
       },
       {
         "cve": "CVE-2026-145459",
@@ -105,8 +105,8 @@
         "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-145459",
         "epss": 0.01835,
-        "percentile": 0.80203,
-        "scoreDate": "2026-12-27"
+        "percentile": 0.80218,
+        "scoreDate": "2026-12-28"
       },
       {
         "cve": "CVE-2026-138442",
@@ -118,8 +118,8 @@
         "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-138442",
         "epss": 0.03327,
-        "percentile": 0.89307,
-        "scoreDate": "2026-12-27"
+        "percentile": 0.89314,
+        "scoreDate": "2026-12-28"
       },
       {
         "cve": "CVE-2026-155117",
@@ -131,8 +131,8 @@
         "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155117",
         "epss": 0.0057,
-        "percentile": 0.48427,
-        "scoreDate": "2026-12-27"
+        "percentile": 0.48445,
+        "scoreDate": "2026-12-28"
       },
       {
         "cve": "CVE-2026-155112",
@@ -144,8 +144,8 @@
         "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155112",
         "epss": 0.03128,
-        "percentile": 0.88613,
-        "scoreDate": "2026-12-27"
+        "percentile": 0.88621,
+        "scoreDate": "2026-12-28"
       },
       {
         "cve": "CVE-2026-155111",
@@ -157,8 +157,8 @@
         "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-155111",
         "epss": 0.01739,
-        "percentile": 0.79076,
-        "scoreDate": "2026-12-27"
+        "percentile": 0.79088,
+        "scoreDate": "2026-12-28"
       },
       {
         "cve": "CVE-2026-152079",
@@ -170,8 +170,8 @@
         "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152079",
         "epss": 0.03171,
-        "percentile": 0.88771,
-        "scoreDate": "2026-12-27"
+        "percentile": 0.88779,
+        "scoreDate": "2026-12-28"
       },
       {
         "cve": "CVE-2026-152070",
@@ -183,8 +183,8 @@
         "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-152070",
         "epss": 0.00916,
-        "percentile": 0.62037,
-        "scoreDate": "2026-12-27"
+        "percentile": 0.62059,
+        "scoreDate": "2026-12-28"
       },
       {
         "cve": "CVE-2026-146888",
@@ -196,8 +196,8 @@
         "action": "Apply mitigations in accordance with vendor instructions, ensuring compliance with CISA’s BOD 26-04 Prioritizing Security Updates Based on Risk (see URL in Notes) guidance and CISA’s “Forensics Triage Requirements” (see URL in Notes). Follow applicable BOD 26-04 guidance for cloud services or discontinue use of the product if mitigations are unavailable. Stakeholders are responsible for evaluating each asset's internet exposure and ensuring adherence to BOD 26-04 patching guidelines.",
         "url": "https://www.cisa.gov/known-exploited-vulnerabilities-catalog?search_api_fulltext=CVE-2026-146888",
         "epss": 0.03843,
-        "percentile": 0.90724,
-        "scoreDate": "2026-12-27"
+        "percentile": 0.90731,
+        "scoreDate": "2026-12-28"
       }
     ]
   },
@@ -272,7 +272,7 @@
       "sourceName": "IBM · 2025",
       "sourceUrl": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls",
       "period": "2025 study",
-      "checkedAt": "2026-12-28T06:58:43.302Z",
+      "checkedAt": "2026-12-28T19:14:39.289Z",
       "status": "verified"
     },
     {
@@ -283,7 +283,7 @@
       "sourceName": "IBM · 2025",
       "sourceUrl": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls",
       "period": "2025 study",
-      "checkedAt": "2026-12-28T06:58:43.302Z",
+      "checkedAt": "2026-12-28T19:14:39.289Z",
       "status": "verified"
     },
     {
@@ -294,7 +294,7 @@
       "sourceName": "World Economic Forum · 2026",
       "sourceUrl": "https://reports.weforum.org/docs/WEF_Global_Cybersecurity_Outlook_2026.pdf",
       "period": "2026 outlook; survey in 2025",
-      "checkedAt": "2026-12-28T06:58:43.302Z",
+      "checkedAt": "2026-12-28T19:14:39.289Z",
       "status": "verified"
     },
     {
@@ -305,7 +305,7 @@
       "sourceName": "IBM · 2025",
       "sourceUrl": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls",
       "period": "2025 study",
-      "checkedAt": "2026-12-28T06:58:43.302Z",
+      "checkedAt": "2026-12-28T19:14:39.289Z",
       "status": "verified"
     },
     {
@@ -316,7 +316,7 @@
       "sourceName": "IBM · 2025",
       "sourceUrl": "https://newsroom.ibm.com/2025-07-30-ibm-report-13-of-organizations-reported-breaches-of-ai-models-or-applications,-97-of-which-reported-lacking-proper-ai-access-controls",
       "period": "2025 study",
-      "checkedAt": "2026-12-28T06:58:43.302Z",
+      "checkedAt": "2026-12-28T19:14:39.289Z",
       "status": "verified"
     },
     {
@@ -327,7 +327,7 @@
       "sourceName": "World Economic Forum · 2026",
       "sourceUrl": "https://reports.weforum.org/docs/WEF_Global_Cybersecurity_Outlook_2026.pdf",
       "period": "2026 outlook; perception of 2025",
-      "checkedAt": "2026-12-28T06:58:43.302Z",
+      "checkedAt": "2026-12-28T19:14:39.289Z",
       "status": "verified"
     },
     {
@@ -338,7 +338,7 @@
       "sourceName": "IBM · 2026",
       "sourceUrl": "https://newsroom.ibm.com/2026-07-29-ibm-study-one-in-four-malicious-breaches-are-ai-enabled,-costing-companies-6-million-on-average",
       "period": "2026 study",
-      "checkedAt": "2026-12-28T06:58:43.302Z",
+      "checkedAt": "2026-12-28T19:14:39.289Z",
       "status": "verified"
     },
     {
@@ -349,7 +349,7 @@
       "sourceName": "FBI IC3 · 2025 Annual Report",
       "sourceUrl": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
       "period": "2025 calendar year",
-      "checkedAt": "2026-12-28T06:58:43.302Z",
+      "checkedAt": "2026-12-28T19:14:39.289Z",
       "status": "verified"
     },
     {
@@ -360,7 +360,7 @@
       "sourceName": "FBI IC3 · 2025 Annual Report",
       "sourceUrl": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
       "period": "2025 calendar year",
-      "checkedAt": "2026-12-28T06:58:43.302Z",
+      "checkedAt": "2026-12-28T19:14:39.289Z",
       "status": "verified"
     },
     {
@@ -371,7 +371,7 @@
       "sourceName": "FBI IC3 · 2025 Annual Report",
       "sourceUrl": "https://www.ic3.gov/AnnualReport/Reports/2025_IC3Report.pdf",
       "period": "2025 calendar year",
-      "checkedAt": "2026-12-28T06:58:43.302Z",
+      "checkedAt": "2026-12-28T19:14:39.289Z",
       "status": "verified"
     }
   ]
